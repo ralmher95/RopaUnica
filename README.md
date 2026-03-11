@@ -66,14 +66,12 @@ Uno de los aspectos mas importantes ha sido la configuración de productos junto
 
 # Imagenes
 
-Página de Inicio
-docs\contacto con nosotros.png
+![Página de inicio](docs/inicio.png)
 
-Página sobre nosotros
-docs\sobre nosotros.png
+![Página de contacto con nosotros](docs/contacto.png)
 
-Página contacto con nosotros
-docs\contacto con nosotros.png
+![Página de tienda](docs\tienda.png)
 
-Página de tienda
-docs\tienda.png
+![Página de sobre nosotros](docs\nosotros.png)
+
+
