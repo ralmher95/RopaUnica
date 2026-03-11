@@ -70,8 +70,8 @@ Uno de los aspectos mas importantes ha sido la configuración de productos junto
 
 ![Página de contacto con nosotros](docs/contacto.png)
 
-![Página de tienda](docs\tienda.png)
+![Página de tienda](docs/tienda.png)
 
-![Página de sobre nosotros](docs\nosotros.png)
+![Página de sobre nosotros](docs/nosotros.png)
 
 
